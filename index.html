@@ -15,6 +15,8 @@
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="stylesheet" href="style.css">
 <style>
+/* nav fits at tablet widths with the added Our Story link */
+@media(min-width:760px) and (max-width:899px){.menu{gap:14px}.menu a{font-size:.92rem}.brand span{font-size:.95rem}}
 /* CAC registration display (added) */
 .company-info{margin-top:22px;background:#fff;border:1px solid rgba(139,94,60,.25);border-left:4px solid var(--gold);border-radius:12px;padding:16px 18px}
 .company-info h3{margin:0 0 10px}
@@ -40,7 +42,7 @@
     </a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span><span></span></button>
     <nav id="menu" class="menu">
-      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      <a href="#home">Home</a><a href="#about">About</a><a href="our-story.html">Our Story</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
       <a href="#quote" class="btn btn-gold btn-sm">Request a Quote</a>
     </nav>
   </div>
@@ -197,7 +199,7 @@
 <footer class="footer">
   <div class="wrap foot">
     <div><img src="logo.png" alt="TASMEEM WOODWORKS logo" width="64" height="64"><p><b>TASMEEM WOODWORKS</b><br>CRAFTSMANSHIP. RELIABILITY. EXCELLENCE.</p></div>
-    <div><b>Links</b><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+    <div><b>Links</b><a href="#home">Home</a><a href="#about">About</a><a href="our-story.html">Our Story</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
     <div><b>Contact</b><a href="tel:+2347040993252">+234 704 099 3252</a><a href="mailto:tasmeemwoodworks@gmail.com">tasmeemwoodworks@gmail.com</a><span>Abuja, Suleja &amp; Niger State</span></div>
   </div>
   <p class="copy"><span class="regno">CAC Registration No: <b>RC-9967237</b></span>&copy; <span id="year"></span> TASMEEM WOODWORKS. Thank you for considering us for your next woodwork project.</p>
